@@ -1,0 +1,15 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node/Next.js
+frontend/node_modules/
+.next/
+dist/
+
+# OS / 기타
+.DS_Store
+.env
+backend/.env
+frontend/.env
